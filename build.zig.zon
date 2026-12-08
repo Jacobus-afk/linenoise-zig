@@ -34,8 +34,8 @@
     .license = "BSD-2-Clause",
     .dependencies = .{
         .linenoise = .{
-            .url = "git+https://github.com/Jacobus-afk/linenoise.git#01d1e468e442f1ba80b1d17ff743e4822e6cfede",
-            .hash = "N-V-__8AAMOAAgAtXCeNpuHe35957OwsETkl_Zhyl8mCIuqJ",
+            .url = "git+https://github.com/Jacobus-afk/linenoise.git#8b66d9868e9f2ec2d0bb14ed57183eb76ed94acb",
+            .hash = "N-V-__8AAFCDAgAblbEntrnNWZhOgyre5OOqQ13guRIvBkfD",
         },
     },
     .paths = .{
